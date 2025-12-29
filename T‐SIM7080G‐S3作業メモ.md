@@ -37,6 +37,26 @@
 
 # 動作確認
 
+* ホストPC（Ubuntu 25.04）
+* VSCode+PlatformIO
+
+Pythonのvenvをインストール（PlatformIOが必要としている）
+```
+sudo apt install python3-venv
+```
+USBデバイスの設定
+```
+# udevルールをダウンロード・インストール
+curl -fsSL https://raw.githubusercontent.com/platformio/platformio-core/develop/platformio/assets/system/99-platformio-udev.rules | sudo tee /etc/udev/rules.d/99-platformio-udev.rules
+
+# udevをリロード
+sudo udevadm control --reload-rules
+sudo udevadm trigger
+
+# 自分のユーザーをdialoutグループに追加
+sudo usermod -a -G dialout $USER
+sudo usermod -a -G plugdev $USER
+```
 
 # 接続テスト
 
