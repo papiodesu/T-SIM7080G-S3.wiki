@@ -1,4 +1,4 @@
-# 購入
+## 購入
 公式サイトより購入。住所は日本語で入力して結果的に問題はなかった。注文確認メールに住所は英語で記載してとのコメントがついていたので、英語で入力したほうが良いかも。注文メールに返信し、英語の住所と技適マークの商品を送ってくださいと記載した。
 
 * 11月26日に注文
@@ -24,7 +24,7 @@
 ```
 大阪の「りんくう営業所」に１週間以上止まっていた。年末で荷物が多かったからかも。
 
-# 内容物
+## 内容物
 <img height="500" alt="IMG_1540" src="https://github.com/user-attachments/assets/232c98b9-59fd-4e88-b3c2-74cbd9193937" />
 
 * 本体
@@ -32,10 +32,10 @@
 * GPSアンテナ
 ・IOピン２個
 
-# SIM
+## SIM
 ロケットモバイルの「神プラン（Dプラン）」を購入。
 
-# 動作確認
+## 開発環境
 
 * ホストPC（Ubuntu 25.04）
 * VSCode+PlatformIO
@@ -44,6 +44,7 @@ Pythonのvenvをインストール（PlatformIOがPythonのインストールを
 ```
 sudo apt install python3-venv
 ```
+
 USBデバイスの設定
 ```
 # udevルールをダウンロード・インストール
@@ -58,22 +59,36 @@ sudo usermod -a -G dialout $USER
 sudo usermod -a -G plugdev $USER
 ```
 
-# 接続テスト
+私の環境では「ttyACM0」に接続される。
+```
+/dev/ttyACM0
+------------
+Hardware ID: USB VID:PID=303A:1001 SER=30:ED:A0:A5:F8:20 LOCATION=1-4:1.0
+Description: USB JTAG/serial debug unit
+```
 
-# できること
+T‐SIM7080G‐S3のリポジトリをclone
+```
+git clone https://github.com/Xinyuan-LilyGO/LilyGo-T-SIM7080G.git
+```
 
-## コネクタ・ボタン
+## 動作確認
 
-## ESP32
+
+## 接続テスト
+
+## できること
+
+### コネクタ・ボタン
+
+### ESP32
 
 ### IO
 
-## SIM7080
+### SIM7080
 
-### 
+### GPS
 
-## GPS
+### カメラ
 
-## カメラ
-
-## 電源管理
+### 電源管理
