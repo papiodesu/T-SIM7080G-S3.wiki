@@ -25,7 +25,7 @@
 大阪の**りんくう営業所**に１週間以上止まっていた。年末で荷物が多かったからかも。
 
 # 内容物
-<img width="500" alt="IMG_1540" src="https://github.com/user-attachments/assets/232c98b9-59fd-4e88-b3c2-74cbd9193937" />
+<img height="500" alt="IMG_1540" src="https://github.com/user-attachments/assets/232c98b9-59fd-4e88-b3c2-74cbd9193937" />
 
 # SIM
 
