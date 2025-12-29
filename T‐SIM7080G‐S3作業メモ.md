@@ -22,7 +22,7 @@
 28 Nov, 2025 09:03 Mainland China, CN, Departed from sort facility
 28 Nov, 2025 06:55 Mainland China, CN, Arrived at origin facility
 ```
-大阪のり`んくう営業所`に１週間以上止まっていた。年末で荷物が多かったからかも。
+大阪の**りんくう営業所**に１週間以上止まっていた。年末で荷物が多かったからかも。
 
 # 内容物
 
