@@ -71,8 +71,32 @@ T‐SIM7080G‐S3のリポジトリをclone
 ```
 git clone https://github.com/Xinyuan-LilyGO/LilyGo-T-SIM7080G.git
 ```
+VSCodeでリポジトリのディレクトリを開くと、PlatformIO関連のファイルがダウンロードされる。
 
 ## 動作確認
+platformio.iniを開いて「src_dir = examples/ATDebug」のみ有効になっていることを確認。
+```
+[platformio]
+; src_dir = examples/AllFunction
+src_dir = examples/ATDebug
+; src_dir = examples/BIGIOT_Gnss_Upload
+```
+
+「T‐SIM7080G‐S3」を接続して右上のチェックボックスから「Upload」を選択するとビルドとアプロードが実行される。
+```
+...
+Writing at 0x0004cf3c... (81 %)
+Writing at 0x00052467... (90 %)
+Writing at 0x00057f83... (100 %)
+Wrote 302992 bytes (169103 compressed) at 0x00010000 in 1.6 seconds (effective 1524.8 kbit/s)...
+Hash of data verified.
+
+Leaving...
+Hard resetting via RTS pin...
+===============================
+```
+
+
 
 
 ## 接続テスト
