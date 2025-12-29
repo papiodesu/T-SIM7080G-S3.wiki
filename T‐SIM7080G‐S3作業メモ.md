@@ -26,9 +26,13 @@
 
 # 内容物
 <img height="500" alt="IMG_1540" src="https://github.com/user-attachments/assets/232c98b9-59fd-4e88-b3c2-74cbd9193937" />
+* 本体
+* モバイル通信アンテナ
+* GPSアンテナ
+・IOピン２個
 
 # SIM
-
+ロケットモバイルの**神プラン（Dプラン）**を購入。
 
 # 動作確認
 
