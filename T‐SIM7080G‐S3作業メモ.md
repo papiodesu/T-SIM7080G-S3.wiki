@@ -40,7 +40,7 @@
 * ホストPC（Ubuntu 25.04）
 * VSCode+PlatformIO
 
-Pythonのvenvをインストール（PlatformIOが必要としている）
+Pythonのvenvをインストール（PlatformIOがPythonのインストールを認識できないため）
 ```
 sudo apt install python3-venv
 ```
