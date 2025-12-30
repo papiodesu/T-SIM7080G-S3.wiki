@@ -60,7 +60,7 @@ sudo usermod -a -G plugdev $USER
 ```
 再ログイン。
 
-私の環境では「ttyACM0」に接続される。PlatformIOの「Devices」をクリック。
+私の環境では「ttyACM0」に接続される。PlatformIOの「Devices」をクリックすると接続を確認できる。
 ```
 /dev/ttyACM0
 ------------
@@ -83,7 +83,7 @@ src_dir = examples/ATDebug
 ; src_dir = examples/BIGIOT_Gnss_Upload
 ```
 
-「T‐SIM7080G‐S3」を接続して右上のチェックボックスから「Upload」を選択するとビルドとアプロードが実行される。
+「T‐SIM7080G‐S3」を接続して右上の「チェック」アイコンから「Upload」を選択するとビルドとアプロードが実行される。
 ```
 ...
 Writing at 0x0004cf3c... (81 %)
@@ -97,8 +97,15 @@ Hard resetting via RTS pin...
 ===============================
 ```
 
-
-
+ATコマンドが通るか確認。右上の「プラグ」アイコンを選択するとシリアルモニタが表示される。
+```
+--- Terminal on /dev/ttyACM0 | 115200 8-N-1
+--- Available filters and text transformations: colorize, debug, default, direct, esp32_exception_decoder, hexlify, log2file, nocontrol, printable, send_on_enter, time
+--- More details at https://bit.ly/pio-monitor-filters
+--- Quit: Ctrl+C | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H
+at
+OK
+```
 
 ## 接続テスト
 
