@@ -58,6 +58,7 @@ sudo udevadm trigger
 sudo usermod -a -G dialout $USER
 sudo usermod -a -G plugdev $USER
 ```
+再ログイン。
 
 私の環境では「ttyACM0」に接続される。PlatformIOの「Devices」をクリック。
 ```
