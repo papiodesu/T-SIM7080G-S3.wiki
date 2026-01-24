@@ -46,6 +46,7 @@ sudo apt install python3-venv
 ```
 
 USBデバイスの設定
+* https://docs.platformio.org/en/latest/core/installation/udev-rules.html
 ```
 # udevルールをダウンロード・インストール
 curl -fsSL https://raw.githubusercontent.com/platformio/platformio-core/develop/platformio/assets/system/99-platformio-udev.rules | sudo tee /etc/udev/rules.d/99-platformio-udev.rules
